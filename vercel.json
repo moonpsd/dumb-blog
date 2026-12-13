@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "redirects": [
+    { "source": "/", "destination": "/blog/index.html", "permanent": false }
+  ]
+}

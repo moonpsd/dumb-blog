@@ -8,20 +8,20 @@
   <body>
     <section id="blog">
       <div class="nav-bar">
-        <a href="https://www.instagram.com/moonpsd_/"
+        <a href="https://www.instagram.com/gabriel.nkm/"
           ><img src="./img/logo.png"
         /></a>
 
         <div class="search">
-          <p>Search Users:</p>
+          <p>Buscar usuários:</p>
           <input type="search" placeholder="@moopsd_" />
-          <button style="cursor: pointer">Search</button>
+          <button style="cursor: pointer">Buscar</button>
         </div>
 
         <div class="log-off">
-          <a>Help</a>
+          <a>Ajuda</a>
           <p>|</p>
-          <a href="javascript:window.location.reload();">LogOut</a>
+          <a href="javascript:window.location.reload();">Sair</a>
         </div>
       </div>
 
@@ -39,10 +39,10 @@
         <div class="feed">
           <div class="profile">
             <div class="user-infos">
-              <img src="./img/mesmerizer-miku(1).gif" alt="@moonpsd_" />
+              <img src="./img/51f15a0380a060bc9d6d065f88e142a7.jpg" alt="@moonpsd_" />
               <div class="infos">
-                <h3>Hello i'm <strong style="color: #b7e520;">Gabriel Nakamura</strong></h3>
-                <p>he/him</p>
+                <h3>Oi, eu sou <strong style="color: #b7e520;">Gabriel Nakamura</strong></h3>
+                <p>ele/dele</p>
 
                 <div class="status">
                   <div class="status-info"></div>
@@ -52,104 +52,133 @@
             </div>
 
             <div class="about-me">
-              <h3>About me:</h3>
-              <p>For the past 6 years, I’ve been creating modern, eye-catching designs that bring music covers and visual projects to life.</p>
+              <h3>Sobre mim:</h3>
+              <p>Shōja hitsumetsu, esha jōri</p>
             </div>
 
             <div class="interest">
-              <h3>Informations:</h3>
+              <h3>Informações:</h3>
 
               <div class="interest-containers">
-                <h4>Softwares:</h4>
+                <h4>Programas:</h4>
                 <P><img src="./img/Apps/ps.png">Photoshop</P>
                 <p><img src="./img/Apps/ae.png">After Effects</p>
                 <p><img src="./img/Apps/Visual_Studio_Code_1.35_icon.svg.png">VS Code</p>
               </div>
 
               <div class="interest-containers">
-                <h4>Spoken languages:</h4>
-                <P><img src="./img/Apps/br.png">Brazilian Portuguese</P>
-                <p><img src="./img/Apps/eng.png">English (conversational)</p>
+                <h4>Idiomas:</h4>
+                <P><img src="./img/Apps/br.png">PT-br</P>
+                <p><img src="./img/Apps/eng.png">Inglês</p>
               </div>
 
               <div class="interest-containers">
-                <h4>Contact:</h4>
+                <h4>Contato:</h4>
                 <P><img src="./img/Apps/542638.png">gnakamura96@gmail.com</P>
                 <p class="bottom"><img src="./img/ig.png">@moonpsd_</p>
               </div>
             </div>
 
             <div class="interest">
-              <h3>My interests:</h3>
+              <h3>Meus interesses:</h3>
 
               <div class="interest-containers">
-                <h4>Music:</h4>
+                <h4>Música:</h4>
                 <P><img src="./img/Apps/nina.png">Ninajirachi</P>
                 <p><img src="./img/Apps/frost.png">FrostChildren</p>
                 <p><img src="./img/Apps/pink.png">AKRILLA</p>
               </div>
               <div class="interest-containers">
-                <h4>Series:</h4>
+                <h4>Séries:</h4>
                 <P><img src="./img/Apps/suga.png">Sangatsu no Raion</P>
                 <p><img src="./img/Apps/frie.png">Sōsō no Frieren</p>
                 <p class="bottom"><img src="./img/Apps/full.png">Full Metal Alchemist</p>
               </div>
             </div>
-
-            <div class="social-infos">
-              <div class="container-social">
-                <button type="button" onclick="window.location.href='https://www.instagram.com/moonpsd_/'" class="top"><img src="./img/ig.png"> Instagram</button>
-                <button type="button" onclick="window.location.href='https://github.com/moonpsd'"><img src="./img/git.png"> Github</button>
-              </div>
-
-              <div class="container-social-1">
-                <button type="button" onclick="window.location.href='https://x.com/moonpsd_'"><img src="./img/tt.png"> Twitter</button>
-                <button type="button" onclick="window.location.href='https://www.youtube.com/@moonpsd_'"><img src="./img/yt.png"> Youtube</button>
-              </div>
-
-              <div class="container-social-2">
-                <button type="button" onclick="window.location.href='https://steamcommunity.com/id/moonpsd/'"><img src="./img/st.png"> Steam</button>
-                <button type="button" onclick="window.location.href='https://open.spotify.com/user/tmap41avnzsba3aliqmyz1x7n?si=d283175a5c0a4abd'"><img src="./img/spt.png"> Spotify</button>
-              </div>
-            </div>
           </div>
           <div class="about">
-            <div class="block-1">
+            <details class="block-1 topic-composer" id="topic-admin">
+              <summary>Área de administração</summary>
+              <noscript>Ative o JavaScript para desbloquear a publicação.</noscript>
+              <form id="topic-admin-form">
+                <label for="topic-admin-key">Chave para publicar ou apagar</label>
+                <input type="password" id="topic-admin-key" autocomplete="off" required />
+                <div class="topic-actions"><button type="submit">Desbloquear</button></div>
+                <p id="topic-admin-feedback" role="status"></p>
+              </form>
+            </details>
+            <form class="block-1 topic-composer" id="topic-composer" hidden>
+              <label for="topic-title">Título do tópico</label>
+              <input type="text" id="topic-title" maxlength="80" placeholder="Tópico (opcional)" />
+              <textarea id="topic-text" rows="3" maxlength="280"
+                placeholder="O que está acontecendo?" aria-label="Texto do tópico"
+                aria-describedby="topic-count topic-note"></textarea>
+              <div class="topic-options">
+                <label for="topic-layout">Formato
+                  <select id="topic-layout">
+                    <option value="compact">Imagem ao lado</option>
+                    <option value="featured">Foto grande</option>
+                  </select>
+                </label>
+                <label for="topic-image">Adicionar imagem
+                  <input type="file" id="topic-image" accept="image/jpeg,image/png,image/webp,image/gif"
+                    aria-describedby="topic-image-note" />
+                </label>
+              </div>
+              <small id="topic-image-note">JPG, PNG, WebP ou GIF de até 1 MB. O formato de foto grande exige uma imagem.</small>
+              <div class="topic-actions">
+                <span id="topic-count">0 / 280</span>
+                <button type="submit" disabled>Publicar</button>
+              </div>
+              <small id="topic-note">Os tópicos publicados ficam visíveis para todos os visitantes.</small>
+              <p id="topic-feedback" role="status"></p>
+            </form>
+
+            <div id="published-topics" class="published-topics"></div>
+            <template id="topic-template">
+              <article class="block-1 published-topic">
+                <img alt="Imagem do tópico" hidden />
+                <div class="published-topic-content">
+                  <h4>Tópico</h4>
+                  <time></time>
+                  <p></p>
+                  <button type="button" class="topic-delete" aria-label="Apagar tópico" title="Apagar tópico" hidden></button>
+                </div>
+              </article>
+            </template>
+
+            <article class="block-1 block-1--featured" data-example-topic="featured">
+              <figure>
+                <img src="./img/mesme-miku.jpg" alt="Ilustração da Hatsune Miku" />
+                <figcaption>
+                  <time datetime="2026-04-14">Data: 14/04/2026</time>
+                  <p>Legenda de exemplo para esta publicação.</p>
+                  <button type="button" class="topic-delete" aria-label="Apagar tópico" title="Apagar tópico" disabled hidden></button>
+                </figcaption>
+              </figure>
+            </article>
+
+            <div class="block-1" data-example-topic="miku">
               <img src="./img/mesme-miku.jpg" alt="@moonpsd_" />
 
               <div class="b-text">
                 <h4>Tópico</h4>
                 <h5>14/04/2026</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis. </p>
+                <p>Texto de exemplo para esta publicação.</p>
+                <button type="button" class="topic-delete" aria-label="Apagar tópico" title="Apagar tópico" disabled hidden></button>
               </div>
             </div>
 
-            <div class="block-1">
+            <div class="block-1" data-example-topic="miku-2">
               <img src="./img/mesme-miku-2.jpg" alt="@moonpsd_" />
 
               <div class="b-text">
                 <h4>Tópico</h4>
                 <h5>14/04/2026</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis. </p>
+                <p>Texto de exemplo para esta publicação.</p>
+                <button type="button" class="topic-delete" aria-label="Apagar tópico" title="Apagar tópico" disabled hidden></button>
               </div>
             </div>
-
-            <div class="separation"></div>
-
-            <div class="player">
-              <div class="main-track">
-                <img id="cover" src="" alt="Capa">
-                <div class="info">
-                  <h3 id="track">Carregando...</h3>
-                  <p id="artist"></p>
-                </div>
-              </div>
-
-              <div class="player-list" id="player-list"></div>
-            </div>
-
-            <div class="separation"></div>
-
           </div>
           <div class="stuff">
             <div class="ds-clock">
@@ -162,19 +191,6 @@
             <div class="img-stf">
               <img src="./img/biqueira-2.png">
             </div>
-
-            <!-- <div id="music">
-              <img id="cover" width="100" height="100" />
-              <div class="artis-song">
-                <p id="song">Nada tocando 🎧</p>
-                <p id="artist"></p>
-
-                <div class="player">
-                  <div class="progress-bar">
-                    <div class="progress"></div>
-                  </div>
-                </div>
-              </div> -->
             </div>
           </div>
         </div>
